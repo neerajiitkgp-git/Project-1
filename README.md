@@ -5,7 +5,6 @@ This project involves analyzing a dataset of Netflix movies and TV Shows using P
 Clean the data by handling NULL values and adjusting data types.
 Perform analysis to understand content distribution and trends.
 Dataset Information
-Top Countries: Identifying the top 5 countries with the most content on the platform.
 Create a new database named netflix_db.
 Run the schema creation script provided in this repository to set up the table.
 Import the netflix_titles.csv file into the table.
